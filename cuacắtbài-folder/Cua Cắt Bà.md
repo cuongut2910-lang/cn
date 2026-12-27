@@ -1,0 +1,14 @@
+#### 4. `04_Cua_Cat_Bai` (X = +6)
+- **Tạo hình & cấu trúc khối:**
+  - **Mai & yếm bụng:** Thân cua hình bầu dục ngang mũm mĩm. Phần mai trên cong vòm mềm mại có gờ mép chạy tròn quanh chu vi thân; phần yếm bụng bên dưới trắng kem phồng tròn đều. Chính giữa mặt trên mai có mảng hoa văn phẳng nổi cực nhẹ hình khiên/ngũ giác bo góc màu xanh ngọc lục bảo có đường viền mảnh bao quanh.
+  - **Cặp càng kéo cắt bài:** Hai cánh tay càng mập chia làm 2 đốt tròn mượt vươn rộng sang hai bên và chếch lên trên. Điểm nối giữa tay càng và đầu càng là **khớp cầu tròn lớn màu vàng**. Phần đầu càng được cách điệu thành **mũi kéo cắt bài** gồm 2 lưỡi dẹt bản rộng chéo nhau hình chữ V, các cạnh được Bevel mịn kiểu đồ chơi an toàn.
+  - **Chân & cuống mắt:** Hai bên hông thân có 3 cặp chân (tổng 6 chân) chia 2 đốt cong gập xuống, đầu chân bo tròn chạm chính xác mặt phẳng Z = 0 để nâng đỡ toàn thân cua. Trên đỉnh trước mai có 2 cuống mắt hình trụ ngắn vươn thẳng đứng, đầu mỗi cuống là 1 quả cầu tròn màu vàng (mặt trước mỗi cầu gắn đồng tử đen nhỏ tròn kèm điểm sáng trắng).
+- **Bảng màu & vật liệu (Matte toy, Roughness 0.35–0.42):**
+  - Mai trên, các chân & cánh tay càng: Đỏ cam (`#E25239`)
+  - Vùng bóng chuyển khối dưới mép mai & khớp chân: Đỏ thẫm (`#AF2E1B`)
+  - Bụng & yếm dưới: Trắng kem (`#F9F3E4`)
+  - Lưỡi kéo cắt bài trên hai càng: Xanh xám nhạt (`#819EAE`)
+  - Khớp cầu tròn ở càng & đầu cuống mắt: Vàng tươi (`#F4B224`)
+  - Điểm sáng đỉnh khớp tròn: Vàng sáng (`#FFD756`)
+  - Hoa văn trên lưng mai: Xanh ngọc lục bảo (`#3C9174`), viền hoa văn xanh ngọc nhạt (`#63B396`)
+  - Đồng tử mắt: Đen tối (`#1C1C1C`), điểm sáng tròn nhỏ (`#FFFFFF`)
