@@ -1,0 +1,15 @@
+#### 3. `03_Muc_Nang_Bang_Ve_CAD` (X = 0)
+- **Tạo hình & cấu trúc khối:**
+  - **Thân chính & vỏ mai:** Dáng mực nang bầu dục dẹt nằm ngang, mập mạp dễ thương. Phần trên là lớp vỏ mai trơn mượt cong vòm đều như mô hình thiết kế CAD, phía trước có mép vòm ôm gọn lấy phần đầu. Mặt bụng bên dưới bầu tròn mềm, thuôn nhẹ về phía sau.
+  - **Diềm sóng vây bơi:** Chạy liên tục bao quanh hai bên hông và vòng liền ra tận phía sau đuôi là một dải vây diềm mỏng uốn lượn hình sóng sin nhịp nhàng (khoảng 5–6 bước sóng mỗi bên). Mép ngoài cùng của dải diềm được tạo gờ viền bo tròn dày hơn một chút để bắt sáng rõ.
+  - **Đầu, mắt & xúc tu:** Phía trước là khối đầu tròn gắn liền 8 xúc tu mập mạp (2 xúc tu ngoài hơi dài hơn, các xúc tu giữa ngắn hơn) uốn cong mềm rủ xuống phía trước và hơi xòe ra ngoài để làm điểm tựa chạm nhẹ gần Z = 0. Hai mắt cầu tròn to đặt ở hai bên đầu, bao quanh bằng vòng viền hốc mắt nổi nhẹ kiểu gờ kỹ thuật.
+- **Bảng màu & vật liệu (Matte toy, Roughness 0.36–0.42):**
+  - Thân chính, mai trên & đầu mực: Xanh dương đậm (`#1E4976`)
+  - Vùng bóng chuyển khối dưới mép mai: Xanh thẫm (`#143254`)
+  - Điểm sáng phản chiếu trên bề mặt mai: Xanh biển trung (`#3A72A4`)
+  - Diềm sóng vây bơi: Xanh ngọc nhạt (`#64AEC5`)
+  - Gờ sáng viền mép ngoài diềm sóng: Xanh aqua (`#92D3E3`)
+  - Bụng & phần dưới xúc tu: Kem cát (`#E8DBC0`)
+  - Bóng vùng gốc xúc tu: Nâu kem tối (`#C8B898`)
+  - Mắt tròn: Vàng tươi (`#F3BE20`)
+  - Viền hốc mắt: Vàng hổ phách (`#C08D12`)
