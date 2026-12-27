@@ -1,0 +1,17 @@
+#### 2. `02_Leviathan_Do_Thi_Co` (X = -6)
+- **Tạo hình & cấu trúc khối:**
+  - **Thân chính:** Quái thú biển cổ đại dáng thuôn dài kiểu plesiosaur kết hợp cá voi cổ đại (chiều dài khoảng 4.5–5m). Thân giữa nở rộng và chắc khỏe, phần cổ ngắn nối mượt vào đầu, phần thân sau thuôn dài dần về cuống đuôi. Mặt bụng dưới phẳng mượt nhẹ để dễ cân đối với bộ vây.
+  - **Đầu, hàm & miệng:** Đầu hơi dẹt, mõm thuôn nhọn bo tròn. Miệng mở rộng kiểu gầm/cười ngầu hướng về phía trước: hàm trên màu tím than, hàm dưới màu kem cát. Khoang miệng bên trong khoét sâu tạo màu đỏ sẫm, gắn 4 răng nanh chính (2 trên, 2 dưới) hình nón bo tròn nhẹ ở đầu răng (cùng hàng răng nhỏ lưa thưa phía trong nếu cần). Hai mắt hình oval sắc sảo đặt hơi xếch hai bên đầu, hơi lõm nhẹ vào hốc mắt.
+  - **Giáp lưng xếp lớp:** Dọc sống lưng từ sau gáy kéo dài tới sát gốc đuôi là chuỗi 6–8 phiến giáp vảy sừng xếp gối lên nhau dạng mái ngói cổ đại, mỗi phiến có gờ sống lưng nổi rõ và mép vát Bevel.
+  - **Cặp sừng & vây:** Trên đỉnh đầu mọc cặp sừng cong lớn vươn chéo ra sau và uốn nhẹ vào trong (kiểu vương miện chiến binh). Hai vây ngực phía trước bản dài và rộng, vươn xòe xuống dưới để tạo dáng chống vững trên mặt phẳng Z = 0; hai vây bụng phía sau nhỏ hơn, cũng xòe chéo xuống. Cả 4 vây đều có gờ viền dày màu vàng đất chạy dọc mép trước. Đuôi kết thúc bằng vây đuôi hình lưỡi liềm xẻ chữ V bo tròn hai đầu thùy.
+- **Bảng màu & vật liệu (Matte toy, Roughness 0.38–0.44):**
+  - Thân chính, hàm trên & vây đuôi: Tím than (`#383955`)
+  - Vùng bóng chuyển khối quanh gốc vây & khe giáp: Xanh đen (`#222336`)
+  - Giáp lưng xếp lớp: Xanh ngọc thẫm (`#2C6E72`)
+  - Bụng & hàm dưới: Kem cát (`#DCD0B2`)
+  - Chuyển sắc tối & nếp gấp vùng bụng: Nâu nhạt (`#BCAE92`)
+  - Cặp sừng trên đầu & viền mép trước các vây: Vàng đất (`#D79B3D`)
+  - Điểm sáng ở đỉnh sừng & ngọn vây: Vàng sáng (`#F4BD54`)
+  - Mắt: Vàng tươi (`#FFD214`)
+  - Khoang miệng bên trong: Đỏ sẫm (`#842337`)
+  - Răng nanh: Trắng ngà (`#F2EFE8`)
